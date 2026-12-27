@@ -42,10 +42,6 @@ Evaluated on 4 external images from the web to inspect out-of-distribution gener
 
 ![External Images Test](assets/google_images_test.png)
 
-## Artifacts
-- `assets/training_curves.png`
-- `assets/confusion_matrix.png`
-- `assets/google_images_test.png`
 
 ## Project Structure
 ```text
