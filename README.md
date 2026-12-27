@@ -51,11 +51,6 @@ Evaluated on 4 external images from the web to inspect out-of-distribution gener
 ```text
 .
 ├── garbage_classification_mobilenetv2.ipynb/
-│ 
-├── assets/
-│   ├── training_curves.png
-│   ├── confusion_matrix.png
-│   └── google_images_test.png
 ├── requirements.txt
 ├── .gitignore
 └── README.md
