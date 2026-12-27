@@ -50,8 +50,8 @@ Evaluated on 4 external images from the web to inspect out-of-distribution gener
 ## Project Structure
 ```text
 .
-├── notebooks/
-│   └── garbage_classification_mobilenetv2.ipynb
+├── garbage_classification_mobilenetv2.ipynb/
+│ 
 ├── assets/
 │   ├── training_curves.png
 │   ├── confusion_matrix.png
